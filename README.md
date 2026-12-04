@@ -110,8 +110,7 @@
 <!-- FOOTER WAVE -->
 <img width="100%" src="https://github.com/user-attachments/assets/b67b134f-d988-4807-b61e-666b779a321b" />
 
-<p><i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i></p>
+<p><i>"Code is like humor. When you have to explain it, it's bad." - Cory House</i></p>
 
-⭐ **Star** my repos if you find them helpful!
 
 </div>

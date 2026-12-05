@@ -36,7 +36,7 @@
 ### 🛠️ What I Do & Learn
 
 - 💬 **Ask me about:** `Web Dev`, `React`, `Python`, `UI/UX`
-- 🌱 **Currently learning:** `TypeScript`, `Next.js`
+- 🌱 **Currently learning:** `TypeScript`, `Next.js`, `Rust`,
 - 🤝 **Open to:** Collaborations, Freelance Projects, and Open Source contributions
 
 ---
